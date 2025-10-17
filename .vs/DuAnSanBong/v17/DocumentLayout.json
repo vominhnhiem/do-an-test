@@ -1,0 +1,149 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Study\\Du an San Bong\\Code\\Backup\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{82DE41F3-0C40-4B55-861B-3A2BB9DA0BFC}|DuAnSanBong\\DuAnSanBong.csproj|d:\\study\\du an san bong\\code\\backup\\duansanbong\\frmhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{82DE41F3-0C40-4B55-861B-3A2BB9DA0BFC}|DuAnSanBong\\DuAnSanBong.csproj|solutionrelative:duansanbong\\frmhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82DE41F3-0C40-4B55-861B-3A2BB9DA0BFC}|DuAnSanBong\\DuAnSanBong.csproj|D:\\Study\\Du an San Bong\\Code\\Backup\\duansanbong\\frmdatsan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{82DE41F3-0C40-4B55-861B-3A2BB9DA0BFC}|DuAnSanBong\\DuAnSanBong.csproj|solutionrelative:duansanbong\\frmdatsan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82DE41F3-0C40-4B55-861B-3A2BB9DA0BFC}|DuAnSanBong\\DuAnSanBong.csproj|D:\\Study\\Du an San Bong\\Code\\Backup\\duansanbong\\frmdatnuoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{82DE41F3-0C40-4B55-861B-3A2BB9DA0BFC}|DuAnSanBong\\DuAnSanBong.csproj|solutionrelative:duansanbong\\frmdatnuoc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82DE41F3-0C40-4B55-861B-3A2BB9DA0BFC}|DuAnSanBong\\DuAnSanBong.csproj|D:\\Study\\Du an San Bong\\Code\\Backup\\duansanbong\\frmlichsan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{82DE41F3-0C40-4B55-861B-3A2BB9DA0BFC}|DuAnSanBong\\DuAnSanBong.csproj|solutionrelative:duansanbong\\frmlichsan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82DE41F3-0C40-4B55-861B-3A2BB9DA0BFC}|DuAnSanBong\\DuAnSanBong.csproj|D:\\Study\\Du an San Bong\\Code\\Backup\\duansanbong\\frmtinhluong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{82DE41F3-0C40-4B55-861B-3A2BB9DA0BFC}|DuAnSanBong\\DuAnSanBong.csproj|solutionrelative:duansanbong\\frmtinhluong.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82DE41F3-0C40-4B55-861B-3A2BB9DA0BFC}|DuAnSanBong\\DuAnSanBong.csproj|D:\\Study\\Du an San Bong\\Code\\Backup\\duansanbong\\frmhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82DE41F3-0C40-4B55-861B-3A2BB9DA0BFC}|DuAnSanBong\\DuAnSanBong.csproj|solutionrelative:duansanbong\\frmhome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82DE41F3-0C40-4B55-861B-3A2BB9DA0BFC}|DuAnSanBong\\DuAnSanBong.csproj|D:\\Study\\Du an San Bong\\Code\\Backup\\duansanbong\\frmhome.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82DE41F3-0C40-4B55-861B-3A2BB9DA0BFC}|DuAnSanBong\\DuAnSanBong.csproj|solutionrelative:duansanbong\\frmhome.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{82DE41F3-0C40-4B55-861B-3A2BB9DA0BFC}|DuAnSanBong\\DuAnSanBong.csproj|D:\\Study\\Du an San Bong\\Code\\Backup\\duansanbong\\frmdatsan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{82DE41F3-0C40-4B55-861B-3A2BB9DA0BFC}|DuAnSanBong\\DuAnSanBong.csproj|solutionrelative:duansanbong\\frmdatsan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmHome.cs [Design]",
+              "DocumentMoniker": "D:\\Study\\Du an San Bong\\Code\\Backup\\DuAnSanBong\\frmHome.cs",
+              "RelativeDocumentMoniker": "DuAnSanBong\\frmHome.cs",
+              "ToolTip": "D:\\Study\\Du an San Bong\\Code\\Backup\\DuAnSanBong\\frmHome.cs [Design]",
+              "RelativeToolTip": "DuAnSanBong\\frmHome.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T12:54:44.456Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmHome.cs",
+              "DocumentMoniker": "D:\\Study\\Du an San Bong\\Code\\Backup\\DuAnSanBong\\frmHome.cs",
+              "RelativeDocumentMoniker": "DuAnSanBong\\frmHome.cs",
+              "ToolTip": "D:\\Study\\Du an San Bong\\Code\\Backup\\DuAnSanBong\\frmHome.cs",
+              "RelativeToolTip": "DuAnSanBong\\frmHome.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAEwD4AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T12:54:51.152Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmDatSan.cs [Design]",
+              "DocumentMoniker": "D:\\Study\\Du an San Bong\\Code\\Backup\\DuAnSanBong\\frmDatSan.cs",
+              "RelativeDocumentMoniker": "DuAnSanBong\\frmDatSan.cs",
+              "ToolTip": "D:\\Study\\Du an San Bong\\Code\\DuAnBong\\DuAnSanBong\\frmDatSan.cs [Design]",
+              "RelativeToolTip": "..\\DuAnBong\\DuAnSanBong\\frmDatSan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T01:08:07.847Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmDatSan.cs",
+              "DocumentMoniker": "D:\\Study\\Du an San Bong\\Code\\Backup\\DuAnSanBong\\frmDatSan.cs",
+              "RelativeDocumentMoniker": "DuAnSanBong\\frmDatSan.cs",
+              "ToolTip": "D:\\Study\\Du an San Bong\\Code\\Backup\\DuAnSanBong\\frmDatSan.cs",
+              "RelativeToolTip": "DuAnSanBong\\frmDatSan.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAiwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T01:10:12.195Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmLichSan.cs [Design]",
+              "DocumentMoniker": "D:\\Study\\Du an San Bong\\Code\\Backup\\DuAnSanBong\\frmLichSan.cs",
+              "RelativeDocumentMoniker": "DuAnSanBong\\frmLichSan.cs",
+              "ToolTip": "D:\\Study\\Du an San Bong\\Code\\DuAnBong\\DuAnSanBong\\frmLichSan.cs [Design]",
+              "RelativeToolTip": "..\\DuAnBong\\DuAnSanBong\\frmLichSan.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T13:33:07.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmDatNuoc.cs [Design]",
+              "DocumentMoniker": "D:\\Study\\Du an San Bong\\Code\\Backup\\DuAnSanBong\\frmDatNuoc.cs",
+              "RelativeDocumentMoniker": "DuAnSanBong\\frmDatNuoc.cs",
+              "ToolTip": "D:\\Study\\Du an San Bong\\Code\\DuAnBong\\DuAnSanBong\\frmDatNuoc.cs [Design]",
+              "RelativeToolTip": "..\\DuAnBong\\DuAnSanBong\\frmDatNuoc.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T13:33:06.546Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmTinhLuong.cs [Design]",
+              "DocumentMoniker": "D:\\Study\\Du an San Bong\\Code\\Backup\\DuAnSanBong\\frmTinhLuong.cs",
+              "RelativeDocumentMoniker": "DuAnSanBong\\frmTinhLuong.cs",
+              "ToolTip": "D:\\Study\\Du an San Bong\\Code\\DuAnBong\\DuAnSanBong\\frmTinhLuong.cs [Design]",
+              "RelativeToolTip": "..\\DuAnBong\\DuAnSanBong\\frmTinhLuong.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T13:12:19.123Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmHome.Designer.cs",
+              "DocumentMoniker": "D:\\Study\\Du an San Bong\\Code\\Backup\\DuAnSanBong\\frmHome.Designer.cs",
+              "RelativeDocumentMoniker": "DuAnSanBong\\frmHome.Designer.cs",
+              "ToolTip": "D:\\Study\\Du an San Bong\\Code\\Backup\\DuAnSanBong\\frmHome.Designer.cs",
+              "RelativeToolTip": "DuAnSanBong\\frmHome.Designer.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAIAwwHMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-17T12:59:04.704Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
