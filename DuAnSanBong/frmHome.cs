@@ -11,6 +11,7 @@ using System.Windows.Forms;
 
 namespace DuAnSanBong
 {
+    // nhanh cua nhiem 
     public partial class frmHome : Form
     {
         public frmHome()
